@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Numworx Interaction Data Toolkit"
+type: software
+authors:
+  - family-names: Wei
+    given-names: Hang
+    orcid: "https://orcid.org/0000-0002-5982-4616"
+repository-code: "https://github.com/HangW812/numworx-log-parser"
+abstract: >
+  A modular Python toolkit for processing Numworx touchscreen interaction
+  data, supporting single-point and dual-point tracking in one-dimensional
+  and two-dimensional task spaces.
+keywords:
+  - Numworx
+  - interaction data
+  - trajectory processing
+  - hand tracking
+  - learning analytics
+  - research software
+  - Python
