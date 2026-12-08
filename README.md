@@ -128,3 +128,7 @@ The processing functions have been exercised with local Numworx exports for sing
 ## Citation and data access
 
 Please cite the software using `CITATION.cff` and the specific software version when available. Cite the associated research publication separately when using its methods. This repository contains source code, documentation, usage scripts, and automated tests. Users must provide their own authorized data.
+
+## Related software
+
+This toolkit is independently developed for processing interaction data exported from Numworx. The source code of the Numworx platform is available through the [Numworx DWO project](https://github.com/UtrechtUniversity/numworx-dwo-project).
