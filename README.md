@@ -136,5 +136,7 @@ This toolkit is independently developed for processing interaction data exported
 ## License
 
 Copyright © 2026 Utrecht University.
+
 Developed by Hang Wei at the Freudenthal Institute, Utrecht University.
+
 This software is released under the MIT License. See the [LICENSE](LICENSE) file for details.
