@@ -132,3 +132,9 @@ Please cite the software using `CITATION.cff` and the specific software version 
 ## Related software
 
 This toolkit is independently developed for processing interaction data exported from Numworx. The source code of the Numworx platform is available through the [Numworx DWO project](https://github.com/UtrechtUniversity/numworx-dwo-project).
+
+## License
+
+Copyright © 2026 Utrecht University.
+Developed by Hang Wei at the Freudenthal Institute, Utrecht University.
+This software is released under the MIT License. See the [LICENSE](LICENSE) file for details.
