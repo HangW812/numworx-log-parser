@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
 title: "Numworx Interaction Data Toolkit"
 type: software
+license: MIT
+
 authors:
   - family-names: Wei
     given-names: Hang
@@ -11,6 +13,7 @@ abstract: >
   A modular Python toolkit for processing Numworx touchscreen interaction
   data, supporting single-point and dual-point tracking in one-dimensional
   and two-dimensional task spaces.
+
 keywords:
   - Numworx
   - interaction data
